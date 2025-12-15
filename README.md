@@ -37,6 +37,15 @@ This project demonstrates how to Dockerize a Spring Boot application connected t
 - Docker installed and running on the Jenkins agent machine  
 - Git access to this repository
 
+Preview photos:
+
+<img width="1913" height="975" alt="image" src="https://github.com/user-attachments/assets/d1f654d0-3755-4764-8ecc-d6e66c748930" />
+
+<img width="1852" height="872" alt="image" src="https://github.com/user-attachments/assets/ccbd1e90-23ea-4613-9d97-1cb43efb7fc1" />
+
+<img width="1125" height="812" alt="image" src="https://github.com/user-attachments/assets/dac6198a-607e-4d55-af7e-c756cc6e8006" />
+
+
 
 
 ---
